@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ee">
+  <meta name="description" content="JIANLIN 建立日常飲水的質感。探索簡約設計、耐用材質與長效保溫隨行杯。">
+  <title>JIANLIN — Everyday, Refined.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="announcement">全館滿 NT$1,500 免運｜為日常挑一件值得長久使用的物品</div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="JIANLIN 首頁">JIANLIN<span>®</span></a>
+    <nav class="desktop-nav"><a href="#collection">商品系列</a><a href="#story">品牌理念</a><a href="#details">材質與細節</a></nav>
+    <button class="cart-trigger" id="open-cart" aria-label="開啟購物車">購物袋 <span id="cart-count">0</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">OBJECTS FOR EVERYDAY</p><h1>把日常，<br>留給剛剛好的美好。</h1><p class="hero-desc">不追逐短暫流行。以純粹線條、細緻觸感與可靠保溫，陪伴每一段日常。</p><a class="button button-dark" href="#collection">探索商品 <span>↗</span></a><div class="hero-note">DESIGNED FOR YOUR EVERYDAY RITUAL.</div></div>
+      <div class="hero-visual"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=1200&q=85" alt="極簡不鏽鋼隨行水瓶"><div class="hero-stamp">JIANLIN<br><small>FORM FOLLOWS LIFE</small></div></div>
+    </section>
+    <section class="trust-strip"><span>18/8 不鏽鋼</span><i></i><span>簡約耐看設計</span><i></i><span>為日常而造</span><i></i><span>台灣出貨</span></section>
+    <section class="collection section" id="collection">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION / 01</p><h2>日常選物</h2></div><p>每一件，都從使用體驗開始思考。</p></div>
+      <div class="filters" role="group" aria-label="商品分類"><button class="filter active" data-filter="all">全部商品</button><button class="filter" data-filter="bottle">保溫瓶</button><button class="filter" data-filter="tumbler">隨行杯</button></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+    <section class="editorial" id="story"><div class="editorial-image"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85" alt="咖啡與日常生活"></div><div class="editorial-copy"><p class="eyebrow">LESS, BUT BETTER</p><h2>好的設計，<br>不需要大聲。</h2><p>我們相信，真正耐看的物件不必複雜。從比例、材質到每一次拿起的手感，讓設計自然融入生活，而不是打擾生活。</p><a href="#details" class="text-link">認識 JIANLIN <span>→</span></a></div></section>
+    <section class="details section" id="details"><p class="eyebrow">THE DETAILS MATTER</p><h2>為每天使用而設計</h2><div class="detail-grid"><article><b>01 / MATERIAL</b><h3>安心材質</h3><p>以 18/8 不鏽鋼作為產品設計方向，兼顧耐用與日常清潔便利。</p></article><article><b>02 / FORM</b><h3>恰到好處的比例</h3><p>簡潔外型，適合辦公桌、通勤包與週末移動的生活場景。</p></article><article><b>03 / EXPERIENCE</b><h3>日常使用細節</h3><p>從杯蓋、握持到收納，讓每次使用都直覺而順手。</p></article></div></section>
+    <section class="newsletter"><p class="eyebrow">STAY IN THE LOOP</p><h2>把美好，帶進日常。</h2><p>訂閱品牌消息，掌握新品與限定企劃。</p><form id="newsletter-form"><input type="email" placeholder="輸入電子郵件" required aria-label="電子郵件"><button type="submit">訂閱 →</button></form><small id="newsletter-message">我們只寄送值得閱讀的消息。</small></section>
+  </main>
+  <footer><a class="wordmark" href="#">JIANLIN<span>®</span></a><p>Everyday, Refined.</p><div><a href="#collection">商品系列</a><a href="mailto:hello@jianlin.example">聯絡我們</a><a href="#details">常見問題</a></div><small>© <span id="year"></span> JIANLIN. ALL RIGHTS RESERVED.</small><small class="disclaimer">商品規格、材質與保溫效能以正式上架資訊及實際檢測為準。</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="購物車" aria-hidden="true"><div class="drawer-head"><h2>購物袋 <span id="drawer-count">0</span></h2><button id="close-cart" aria-label="關閉購物車">✕</button></div><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>小計</span><strong id="subtotal">NT$0</strong></div><p>運費將於結帳時確認。滿 NT$1,500 免運。</p><button class="button button-dark full" id="checkout-button">前往結帳 <span>→</span></button></div></aside>
+  <dialog id="checkout-dialog"><form id="checkout-form"><div class="dialog-head"><div><p class="eyebrow">CHECKOUT</p><h2>完成訂購</h2></div><button type="button" class="close-dialog" id="close-checkout">✕</button></div><div id="checkout-summary" class="checkout-summary"></div><div class="form-grid"><label>收件人姓名<input name="name" required autocomplete="name"></label><label>聯絡電話<input name="phone" required type="tel" autocomplete="tel"></label><label class="wide">電子郵件<input name="email" required type="email" autocomplete="email"></label><label class="wide">配送地址<input name="address" required autocomplete="street-address"></label></div><label class="payment-label">付款方式<select name="payment"><option value="cod">貨到付款（示範）</option><option value="transfer">銀行轉帳（示範）</option></select></label><p class="checkout-notice">目前為前端展示版本，尚未串接真實金流與訂單後端；送出只會在本機產生示範訂單，不會收款或寄送商品。</p><button class="button button-dark full" type="submit">確認示範訂單</button><p id="order-result" role="status"></p></form></dialog>
+  <script src="./app.js"></script>
+</body></html>
