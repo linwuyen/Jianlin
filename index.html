@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f3ee">
-  <meta name="description" content="JIANLIN 建立日常飲水的質感。探索簡約設計、耐用材質與長效保溫隨行杯。">
-  <title>JIANLIN — Everyday, Refined.</title>
+  <meta name="description" content="建霖保溫杯，建立日常飲水的質感。探索簡約設計、耐用材質與長效保溫隨行杯。">
+  <title>建霖保溫杯 — Everyday, Refined.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
@@ -12,7 +12,7 @@
 <body>
   <div class="announcement">全館滿 NT$1,500 免運｜為日常挑一件值得長久使用的物品</div>
   <header class="site-header">
-    <a class="wordmark" href="#" aria-label="JIANLIN 首頁">JIANLIN<span>®</span></a>
+    <a class="wordmark" href="#" aria-label="建霖保溫杯首頁">建霖保溫杯</a>
     <nav class="desktop-nav"><a href="#collection">商品系列</a><a href="#story">品牌理念</a><a href="#details">材質與細節</a></nav>
     <button class="cart-trigger" id="open-cart" aria-label="開啟購物車">購物袋 <span id="cart-count">0</span></button>
   </header>
@@ -31,7 +31,7 @@
     <section class="details section" id="details"><p class="eyebrow">THE DETAILS MATTER</p><h2>為每天使用而設計</h2><div class="detail-grid"><article><b>01 / MATERIAL</b><h3>安心材質</h3><p>以 18/8 不鏽鋼作為產品設計方向，兼顧耐用與日常清潔便利。</p></article><article><b>02 / FORM</b><h3>恰到好處的比例</h3><p>簡潔外型，適合辦公桌、通勤包與週末移動的生活場景。</p></article><article><b>03 / EXPERIENCE</b><h3>日常使用細節</h3><p>從杯蓋、握持到收納，讓每次使用都直覺而順手。</p></article></div></section>
     <section class="newsletter"><p class="eyebrow">STAY IN THE LOOP</p><h2>把美好，帶進日常。</h2><p>訂閱品牌消息，掌握新品與限定企劃。</p><form id="newsletter-form"><input type="email" placeholder="輸入電子郵件" required aria-label="電子郵件"><button type="submit">訂閱 →</button></form><small id="newsletter-message">我們只寄送值得閱讀的消息。</small></section>
   </main>
-  <footer><a class="wordmark" href="#">JIANLIN<span>®</span></a><p>Everyday, Refined.</p><div><a href="#collection">商品系列</a><a href="mailto:hello@jianlin.example">聯絡我們</a><a href="#details">常見問題</a></div><small>© <span id="year"></span> JIANLIN. ALL RIGHTS RESERVED.</small><small class="disclaimer">商品規格、材質與保溫效能以正式上架資訊及實際檢測為準。</small></footer>
+  <footer><a class="wordmark" href="#">建霖保溫杯</a><p>Everyday, Refined.</p><div><a href="#collection">商品系列</a><a href="mailto:hello@jianlin.example">聯絡我們</a><a href="#details">常見問題</a></div><small>© <span id="year"></span> 建霖保溫杯. ALL RIGHTS RESERVED.</small><small class="disclaimer">商品規格、材質與保溫效能以正式上架資訊及實際檢測為準。</small></footer>
   <div class="overlay" id="overlay"></div>
   <aside class="cart-drawer" id="cart-drawer" aria-label="購物車" aria-hidden="true"><div class="drawer-head"><h2>購物袋 <span id="drawer-count">0</span></h2><button id="close-cart" aria-label="關閉購物車">✕</button></div><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>小計</span><strong id="subtotal">NT$0</strong></div><p>運費將於結帳時確認。滿 NT$1,500 免運。</p><button class="button button-dark full" id="checkout-button">前往結帳 <span>→</span></button></div></aside>
   <dialog id="checkout-dialog"><form id="checkout-form"><div class="dialog-head"><div><p class="eyebrow">CHECKOUT</p><h2>完成訂購</h2></div><button type="button" class="close-dialog" id="close-checkout">✕</button></div><div id="checkout-summary" class="checkout-summary"></div><div class="form-grid"><label>收件人姓名<input name="name" required autocomplete="name"></label><label>聯絡電話<input name="phone" required type="tel" autocomplete="tel"></label><label class="wide">電子郵件<input name="email" required type="email" autocomplete="email"></label><label class="wide">配送地址<input name="address" required autocomplete="street-address"></label></div><label class="payment-label">付款方式<select name="payment"><option value="cod">貨到付款（示範）</option><option value="transfer">銀行轉帳（示範）</option></select></label><p class="checkout-notice">目前為前端展示版本，尚未串接真實金流與訂單後端；送出只會在本機產生示範訂單，不會收款或寄送商品。</p><button class="button button-dark full" type="submit">確認示範訂單</button><p id="order-result" role="status"></p></form></dialog>
